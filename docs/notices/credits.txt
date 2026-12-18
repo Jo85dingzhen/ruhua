@@ -1,0 +1,50 @@
+入画 · Into Art
+Artwork references, reproductions and software credits
+
+Original public-domain paintings. The generated environments are interactive
+interpretations. Framing, viewpoints, movement and occluded surfaces are reconstructed.
+The Chinese commentary is original, based on the collection entries linked below.
+
+Vincent van Gogh, The Starry Night, 1889
+The Museum of Modern Art, New York, 472.1941
+https://www.moma.org/collection/works/79802
+Image via Google Art Project and Wikimedia Commons, 2011 file revision
+https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+
+Claude Monet, The Japanese Footbridge, 1899
+National Gallery of Art, Washington
+https://www.nga.gov/artworks/74796-japanese-footbridge
+Image via National Gallery of Art and Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Claude_Monet,_The_Japanese_Footbridge,_1899,_NGA_74796.jpg
+
+Vincent van Gogh, Wheat Field with Cypresses, 1889
+The Metropolitan Museum of Art, New York, 1993.132
+https://www.metmuseum.org/art/collection/search/436535
+Image via The Met Open Access
+https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg
+
+Vincent van Gogh, Farmhouse in Provence, 1888
+National Gallery of Art, Washington
+https://www.nga.gov/artworks/52178-farmhouse-provence
+Image via National Gallery of Art and Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh,_Farmhouse_in_Provence,_1888,_NGA_52178.jpg
+
+Vincent van Gogh, Olive Trees, 1889
+The Metropolitan Museum of Art, New York
+https://www.metmuseum.org/art/collection/search/437998
+Image via The Met Open Access
+https://images.metmuseum.org/CRDImages/ep/original/DT1946.jpg
+
+Three.js (MIT)
+https://github.com/mrdoob/three.js
+ONNX Runtime Web (MIT, see also third-party notices)
+https://github.com/microsoft/onnxruntime
+Depth Anything V2 Small by Lihe Yang et al., quantized ONNX conversion
+https://huggingface.co/onnx-community/depth-anything-v2-small
+https://github.com/DepthAnything/Depth-Anything-V2
+Small model, Apache License 2.0. This release embeds the quantized model without changes.
+SHA-256 fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d
+
+Noto Serif SC and Cormorant Garamond Italic, subsets under the SIL Open Font License 1.1
+https://github.com/google/fonts/tree/main/ofl/notoserifsc
+https://github.com/google/fonts/tree/main/ofl/cormorantgaramond
